@@ -1,0 +1,8 @@
+
+.env
+storage/uploads/*
+logs/*.log
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
